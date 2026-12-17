@@ -1,5 +1,7 @@
 TinctoriaQR
 
+Yet another QR Code Generator.
+
 A simple Python program to make a QR code for the site of your choice. The published version makes a QR code for my account at Github: https://github.com/havet
 
 You have to change it for your needs.
