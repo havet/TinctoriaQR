@@ -6,9 +6,9 @@ You have to change it for your needs.
 
 You will get four (4) alternatives:
 
-Black QR-code on white background
-Green QR-code on white background (change to your favorite colour)
-Black QR-code on transparent background
-Green QR-code with your logotype in the center (change to your favorite colour)
+1. Black QR-code on white background
+2. Green QR-code on white background (change to your favorite colour)
+3. Black QR-code on transparent background
+4. Green QR-code with your logotype in the center (change to your favorite colour)
 
 Contributions are welcome. Just make a fork, make a pull request and I will merge as soon as possible.
