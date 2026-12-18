@@ -24,11 +24,11 @@ pip install pyinstaller
 
 Usage:
 
-python -m PyInstaller -i Tinctoria.ico -F --add-data Tinctoria.png:. --add-data gpl-3.0.html:. TinctoriaQR.py
+python -m PyInstaller -i Tinctoria_256.ico -F --add-data Tinctoria.png:. --add-data gpl-3.0.html:. TinctoriaQR.py
 
 You will find the result in the new folder: dist
 
-You can run PyInstaller with similar parameters when you have changed TinctoriaQR to your needs. Please don't forget the TinctoriaQR logotype.
+You can run PyInstaller with similar parameters when you have changed TinctoriaQR to your needs. Please don't forget the TinctoriaQR logotype: Tinctoria_256.ico.
 
 As a demonstration you can use the exe-file in the dist folder.
 
