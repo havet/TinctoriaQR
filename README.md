@@ -16,4 +16,20 @@ You will get four (4) alternatives:
 This is an adaptation of a work for a small association. As the users are old people 80+ it had to be simple and check the imput thoroughly.
 It is prepared to be packaged with PyInstaller in an exe-file for use in Windows.
 
+More information about Pyinstaller at https://pyinstaller.org/en/stable/
+
+Install it with:
+
+pip install pyinstaller
+
+Usage:
+
+python -m PyInstaller -i Tinctoria.ico -F --add-data Tinctoria.png:. --add-data gpl-3.0.html:. TinctoriaQR.py
+
+You will find the result in the new folder: dist
+
+You can run PyInstaller with similar parameters when you have changed TinctoriaQR to your needs. Please don't forget the Tinctoria logotype.
+
+As a demonstration you can use the exe-file in the dist folder.
+
 Contributions are welcome. Just make a fork, make a pull request and I will merge as soon as possible.
