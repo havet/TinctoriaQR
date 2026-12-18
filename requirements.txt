@@ -1,0 +1,3 @@
+# Dependencies: pillow is a fork of PIL
+pillow==12.1.0
+qrcode==8.2
