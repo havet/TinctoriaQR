@@ -28,7 +28,7 @@ python -m PyInstaller -i Tinctoria.ico -F --add-data Tinctoria.png:. --add-data 
 
 You will find the result in the new folder: dist
 
-You can run PyInstaller with similar parameters when you have changed TinctoriaQR to your needs. Please don't forget the Tinctoria logotype.
+You can run PyInstaller with similar parameters when you have changed TinctoriaQR to your needs. Please don't forget the TinctoriaQR logotype.
 
 As a demonstration you can use the exe-file in the dist folder.
 
