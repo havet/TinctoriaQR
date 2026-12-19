@@ -240,7 +240,7 @@ if (val == "Y" or val == "y" or val == "yes" or val == "Yes"):
     
 print("")    
 #val = input("Vill du istället ha en grön QR-kod med Appells logga i mitten och vit bakgrund? (Ja/NEJ): ")
-val = input("Would you instead like to have a green QR-code with your logotype in the center and white background? (Ja/NEJ): ")
+val = input("Would you instead like to have a green QR-code with your logotype in the center and white background? (Yes/NO): ")
 
 #if (val == "N" or val == "n" or val == "nej" or val == "Nej" or val == ""):
 if (val == "N" or val == "n" or val == "no" or val == "No" or val == ""):
